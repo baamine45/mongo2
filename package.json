@@ -1,0 +1,16 @@
+{
+  "name": "mongo2",
+  "version": "1.0.0",
+  "description": "Projet MongoDB et Mongoose - Manipulation de base de données",
+  "main": "myApp.js",
+  "scripts": {
+    "start": "node myApp.js",
+    "server": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "mongodb": "^6.6.0",
+    "mongoose": "^8.4.0"
+  }
+}
